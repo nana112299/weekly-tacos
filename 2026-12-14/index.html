@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="先週のTacos — Weekly All Hands / 感謝のふりかえり" />
+  <title>先週のTacos — Weekly All Hands</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="deck" id="deck" aria-label="先週のTacos Weekly All Hands">
+    <div class="deck__track" id="track">
+
+      <!-- 01 — Cover -->
+      <section class="slide" data-layout="cover" aria-roledescription="slide" aria-labelledby="s1-title">
+        <div class="cover-deco" aria-hidden="true">
+          <div class="blob blob--a"></div>
+          <div class="blob blob--b"></div>
+          <div class="blob blob--c"></div>
+        </div>
+        <div class="slide__inner slide__inner--cover">
+          <header class="cover__top reveal" style="--i:0">
+            <span class="cover__brand">WEEKLY&nbsp;TACOS</span>
+            <span class="sticker sticker--pink">52&nbsp;TACOS</span>
+          </header>
+          <div class="cover__main">
+            <h1 class="display reveal" style="--i:1" id="s1-title">
+              先週の<span class="gradient">Tacos</span>
+            </h1>
+            <p class="lede reveal" style="--i:2">先週(12/4〜12/11)は、合計 52 件の「ありがとう」が飛び交いました（スレッド内の返信も含む）。<br />14名が送り手となり、13名に感謝が届きました。</p>
+          </div>
+          <footer class="cover__foot reveal" style="--i:3">
+            <span>全社定例</span>
+            <span class="dot"></span>
+            <span>2026.12.14</span>
+            <span class="dot"></span>
+            <span>Tacos Weekly</span>
+          </footer>
+        </div>
+      </section>
+
+      <!-- 02 — Section: サマリ -->
+      <section class="slide section--grape" data-layout="section" aria-roledescription="slide" aria-labelledby="s2-title">
+        <div class="section-deco" aria-hidden="true">
+          <div class="blob blob--pink blob--big"></div>
+        </div>
+        <div class="slide__inner">
+          <span class="kicker reveal" style="--i:0">01 / 03</span>
+          <div class="section__num reveal" style="--i:1">01</div>
+          <h2 class="section__title reveal" style="--i:2" id="s2-title">先週の <em class="highlight">サマリ</em></h2>
+          <p class="section__sub reveal" style="--i:3">先週は合計 52 件のTacos（スレッド内の返信も含む）。<br />増谷さんが誕生日のお祝いで13件と最も多く感謝を受け取り、宮城さん・山内さんが7件ずつで最も多く送りました。<br />2人の誕生日のお祝い、外報・商談FBへのお礼、コーポレートの細やかな気遣いへの感謝が中心でした。</p>
+        </div>
+      </section>
+
+      <!-- 03 — 数字（総数＋Top3 受け／送り）-->
+      <section class="slide" data-layout="stats" aria-roledescription="slide" aria-labelledby="s3-title">
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">By the numbers</span>
+            <h2 class="title" id="s3-title">先週を <em class="highlight">数字で</em></h2>
+          </header>
+          <div class="tacos-stats">
+            <div class="stat-hero reveal" style="--i:1">
+              <b class="metric__num" data-count="52">0</b><span class="u">件</span>
+              <span class="lbl">12/4〜12/11に送られたTacosの総数（🌮の数ベース・スレッド返信含む）</span>
+            </div>
+            <div class="rank-pair">
+              <div class="rank-col reveal" style="--i:2">
+                <h3 class="recv">最も多く感謝を受けた Top3</h3>
+                <ol>
+                  <li><span class="b">1</span><span>増谷さん</span><span class="m">13件</span></li>
+                  <li><span class="b">2</span><span>山内さん</span><span class="m">10件</span></li>
+                  <li><span class="b">3</span><span>中村(峻)さん</span><span class="m">8件</span></li>
+                </ol>
+                <p class="rank-note">※増谷さんには誕生日のお祝いで7名から計13件。山内さんには誕生日のお祝いに加え、日々の気遣いへの感謝が5名から届きました</p>
+              </div>
+              <div class="rank-col reveal" style="--i:3">
+                <h3 class="sent">最も多く感謝を送った Top3</h3>
+                <ol>
+                  <li><span class="b">1</span><span>宮城さん・山内さん</span><span class="m">各7件</span></li>
+                  <li><span class="b">3</span><span>岡部さん・田中さん</span><span class="m">各6件</span></li>
+                </ol>
+                <p class="rank-note">※1位は各7件で2名、3位は各6件で2名が並びました。先週の送り手は全部で14名です</p>
+              </div>
+            </div>
+            <div class="reveal" style="--i:4; margin-top:1rem; padding:.9rem 1.2rem; background:rgba(81,208,168,.12); border:1px solid var(--mint); border-radius:16px; font-size:.85rem; line-height:1.65; color:var(--fg);">
+              <strong>📚 ナレッジ活用タコス：0件</strong><br />
+              先週は、以前共有されたナレッジを試したことが本文から明確に読み取れるTacosはありませんでした
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 — 先週のTacos 全件（日時つき・日付順・1ページ） -->
+      <section class="slide" data-layout="taco-list" aria-roledescription="slide" aria-labelledby="s4-title">
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker">All Tacos — 39件のやり取り・🌮52個（送信日時順・スレッド返信含む）</span>
+            <h2 class="title" id="s4-title">先週の <em class="squiggle">Tacos 全件</em></h2>
+          </header>
+          <ul class="taco-grid taco-grid--all reveal" style="--i:1" role="list">
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/4 11:32</time>宮城さん<span class="arrow">→</span>中村(峻)さん</span><span class="taco-item__msg">清水さんを気にかけ、クライアントAの示唆出しやリスト情報付与。自主的に周囲へGiveする立ち回りが素敵！Mr.DigiMan（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/4 11:35</time>堺さん<span class="arrow">→</span>中村(峻)さん</span><span class="taco-item__msg">視野の広さに！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/4 14:38</time>岡部さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">確認に対する回答が丁寧かつわかりやすくてめちゃ助かりました</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 09:36</time>田中さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！成長するためのスタンスから実務面でのFBまで大変勉強させていただいています（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 09:38</time>宮城さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます。ビジネスマンとしても、漢としてもカッコいいなと憧れてます（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 10:40</time>松居さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 14:50</time>轟さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！商談や営業面で的確なFBをいただき、日々刺激を受けています（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 19:27</time>中村(峻)さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 19:32</time>堺さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！ご自身の予定がある中でも相談にのっていただき（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/5 23:16</time>坪井さん<span class="arrow">→</span>増谷さん</span><span class="taco-item__msg">お誕生日おめでとうございます！！！（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 09:27</time>山内さん<span class="arrow">→</span>浦上さん</span><span class="taco-item__msg">スカウト開封率の割り出し→施策案の検討・打診まで。浦上さんのスカウト送信後は一気に応募が来る（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 12:59</time>安達さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">さすがの気遣い（Xのヘッダー写真の差し替え提案）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 13:00</time>岡部さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">オフィスの写真にするという提案も素晴らしい！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 13:50</time>中村(峻)さん<span class="arrow">→</span>轟さん</span><span class="taco-item__msg">資料送付の自動化の為にskills共有ありがとう！効率よく架電を回すことができます</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 20:21</time>清水さん<span class="arrow">→</span>中村(峻)さん</span><span class="taco-item__msg">いつもクライアントAについて声掛けしてくれて。ピックやトークについてのアドバイスもとても助かってます</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 20:23</time>清水さん<span class="arrow">→</span>宮城さん</span><span class="taco-item__msg">外報ありがとうございました！断りが来たときに何を聞けば次回のアポに繋がるか、すごく参考になりました</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 20:26</time>田中さん<span class="arrow">→</span>菊池さん</span><span class="taco-item__msg">うまくいかなかった理由を踏まえ、1次商談の次アクションの設計について遅くまで外報してくださり（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/7 20:28</time>安達さん<span class="arrow">→</span>菊池さん</span><span class="taco-item__msg">ナイス外報</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 09:16</time>轟さん<span class="arrow">→</span>生井さん</span><span class="taco-item__msg">急なご依頼にもかかわらず、早々にご対応いただき大変助かりました</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 09:38</time>中村(峻)さん<span class="arrow">→</span>生井さん</span><span class="taco-item__msg">とても助かりました！ありがとうございます</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 10:01</time>宮城さん<span class="arrow">→</span>堺さん</span><span class="taco-item__msg">自身のHR案件のリストをご共有。非常に助かります！長期的なご支援ができそうです</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 18:43</time>山内さん<span class="arrow">→</span>杉浦さん</span><span class="taco-item__msg">先方へのnote掲載確認を迅速に行っていただき</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 18:43</time>山内さん<span class="arrow">→</span>岡部さん</span><span class="taco-item__msg">Corporateロードマップの件、質問に対してすごく丁寧に回答いただき</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 18:44</time>岡部さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">こちらこそ記事とか採用周りバンバン動いててすごいありがとう！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 19:42</time>宮城さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">感謝を伝えることが習慣化していて素敵。細かなコミュニケーションや先回りするスタンス、見習うべきことが多いです</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/8 20:20</time>田中さん<span class="arrow">→</span>安達さん</span><span class="taco-item__msg">定例でのサポートから定時後の商談FBまで、みっちり時間とお心遣いを賜り（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:15</time>海老根さん<span class="arrow">→</span>中村(峻)さん・轟さん</span><span class="taco-item__msg">素晴らしい能動的な取り組み！ナイスギブ！（業界業種の勉強資料づくり・各🌮×1）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:21</time>堺さん<span class="arrow">→</span>中村(峻)さん</span><span class="taco-item__msg">最近、こういった主体性を持った取り組みが率先して行われていることに！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:21</time>岡部さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">お誕生日おめでとう！大量のお仕事を卒なくこなしてる姿、ほんとに尊敬してます</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:23</time>宮城さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">お誕生日おめでとうございます。いつも皆さんのサポートありがとうございます！</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:33</time>中村(峻)さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">お誕生日おめでとうございます！これからもよろしくお願いします</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 08:37</time>杉浦さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">お誕生日おめでとうございます。いつも丁寧で正確でスピーディーな対応、本当に尊敬してます</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/9 17:51</time>大嶋さん<span class="arrow">→</span>中村(峻)さん</span><span class="taco-item__msg">案件について丁寧に教えていただき。いち早く身につけて貢献できるようにします（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/10 16:56</time>山内さん<span class="arrow">→</span>田中さん</span><span class="taco-item__msg">依頼に対して迅速かつ丁寧に動画付きで回答してくださり分かりやすく、助かりました</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/10 17:31</time>杉浦さん<span class="arrow">→</span>岡部さん</span><span class="taco-item__msg">これすごい！お店の予約もかなりスムーズになるから助かります（🌮×2）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/10 17:36</time>山内さん<span class="arrow">→</span>岡部さん</span><span class="taco-item__msg">お店の予約する時、どこにすれば良いのか悩みがちなので大変助かります</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/11 08:20</time>岡部さん<span class="arrow">→</span>山内さん</span><span class="taco-item__msg">採用広報noteの記事で大変素敵に書いてくださり。文章能力すごい！（スレッドで🌮を追加）</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/11 09:17</time>山内さん<span class="arrow">→</span>宮城さん</span><span class="taco-item__msg">営業事務求人の件でエージェントの知り合いに確認しますと声がけ。早速5社に確認してくださり</span></li>
+            <li class="taco-item"><span class="taco-item__who"><time class="taco-item__t">12/11 09:19</time>岡部さん<span class="arrow">→</span>宮城さん</span><span class="taco-item__msg">いつもお心遣いいただきありがとうございます！</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 05 — Section: クリティカルTacos -->
+      <section class="slide section--pink" data-layout="section" aria-roledescription="slide" aria-labelledby="s5-title">
+        <div class="section-deco" aria-hidden="true">
+          <div class="blob blob--mint blob--big"></div>
+        </div>
+        <div class="slide__inner">
+          <span class="kicker reveal" style="--i:0">02 / 03</span>
+          <div class="section__num reveal" style="--i:1">02</div>
+          <h2 class="section__title reveal" style="--i:2" id="s5-title">特に深かった <em class="highlight">Tacos</em></h2>
+          <p class="section__sub reveal" style="--i:3">チームプレー ／ 営業チーム ／ 学び・Give の 3 ジャンルから、特に深かった 1 本ずつを表彰。</p>
+        </div>
+      </section>
+
+      <!-- 06 — Award: チームプレー -->
+      <section class="slide" data-layout="two-column" aria-roledescription="slide" aria-labelledby="s6-title">
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker"><span class="genre-chip genre-chip--team">🤝 チームプレー</span> ― 山内さん、宮城さん、岡部さん、安達さん、中村(峻)さん、杉浦さん</span>
+            <h2 class="title" id="s6-title">先回りの気遣いと「ありがとう」の習慣で<br /><em class="squiggle">5名から10件が届いた山内さん</em></h2>
+          </header>
+          <div class="award-block">
+            <div class="award-badge reveal" style="--i:1">🏆</div>
+            <blockquote class="award-quote reveal" style="--i:2">
+              「<strong>日々感謝の気持ちを伝えること（タコスを送ること）が習慣化していて素敵だな</strong>と感じました！！<br />また、多岐にわたる業務に携わり僕自身もですが、多くの方をサポートされているんだなと感じ、感謝並びに尊敬の念でいっぱいです🌮<br />いつも多くの方への<strong>細かなコミュニケーションや先回りするスタンス</strong>見習うべきことが多いです」
+            </blockquote>
+            <div class="award-footer reveal" style="--i:3">
+              <div class="award-reason">
+                <h3>この一本が刺さる理由</h3>
+                <ul>
+                  <li>山内さん自身が送付7件で1位タイ。感謝を送る側の姿勢そのものが称賛された</li>
+                  <li>Xのヘッダー写真の差し替え提案には安達さん・岡部さんから「さすがの気遣い」と🌮が続いた</li>
+                  <li>12/9の誕生日には岡部さん・宮城さん・中村(峻)さん・杉浦さんの4名がスレッドでお祝いを重ねた</li>
+                </ul>
+              </div>
+              <div class="award-notice">
+                <h3>このTacosが気づかせること</h3>
+                <p>感謝を言葉にし続ける人のもとには、感謝が集まる。先回りの一言が、チームの動きを軽くしている。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 — Award: 営業チーム -->
+      <section class="slide" data-layout="two-column" aria-roledescription="slide" aria-labelledby="s7-title">
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker"><span class="genre-chip genre-chip--sales">💼 営業チーム</span> ― 菊池さん、田中さん、安達さん</span>
+            <h2 class="title" id="s7-title">うまくいかなかった理由から次の一手を設計し<br /><em class="squiggle">遅くまで外報した菊池さん</em></h2>
+          </header>
+          <div class="award-block">
+            <div class="award-badge reveal" style="--i:1">🏆</div>
+            <blockquote class="award-quote reveal" style="--i:2">
+              「土日含め、<strong>今日までのうまくいかなかった理由を踏襲し、1次商談における次アクションの設計</strong>について<br />遅くまで外報してくださりありがとうございました。<br /><br />「売り切る」より前に、まずは<strong>「次に繋げること」を目標にFS</strong>できればと思うので、引き続きご指導ご鞭撻のほどいただけますと幸いです！🌮🌮」<br />「ナイス外報🌮」
+            </blockquote>
+            <div class="award-footer reveal" style="--i:3">
+              <div class="award-reason">
+                <h3>この一本が刺さる理由</h3>
+                <ul>
+                  <li>受けた外報から「売り切る前に次に繋げる」という具体的な目標を言葉にして返した</li>
+                  <li>スレッドでは安達さんも「ナイス外報」と🌮を重ねた</li>
+                  <li>田中さんは翌日も安達さんへ「定時後の商談FBまで」と🌮×2。清水さん→宮城さんの外報へのお礼も含め、FBが循環した週だった</li>
+                </ul>
+              </div>
+              <div class="award-notice">
+                <h3>このTacosが気づかせること</h3>
+                <p>うまくいかなかった理由を一緒に振り返る時間が、次の商談の設計図になる。外報は、受けた側の言葉で返ると価値が倍になる。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 — Award: 学び・Give -->
+      <section class="slide" data-layout="two-column" aria-roledescription="slide" aria-labelledby="s8-title">
+        <div class="slide__inner">
+          <header class="slide-head reveal" style="--i:0">
+            <span class="kicker"><span class="genre-chip genre-chip--learn">💡 学び・Give</span> ― 中村(峻)さん、宮城さん、海老根さん、堺さん、清水さん、大嶋さん</span>
+            <h2 class="title" id="s8-title">自分から周りへGiveし続け<br /><em class="squiggle">「Mr.DigiMan」と呼ばれた中村(峻)さん</em></h2>
+          </header>
+          <div class="award-block">
+            <div class="award-badge reveal" style="--i:1">🏆</div>
+            <blockquote class="award-quote reveal" style="--i:2">
+              「いつも陸斗君の事を気にかけてくれてありがとうございます！！！<br /><strong>クライアントAの示唆出しやリスト情報付与</strong>助かってます<br /><br />また、<strong>自身のやってきたことの言語化が上手</strong>だなと会話を横で聞きながら思ってます<br /><br /><strong>自主的に周囲へGiveする立ち回りが素敵です！！ Mr.DigiMan</strong>🌮🌮」<br />「素晴らしい能動的な取り組み！ナイスギブ！🌮」
+            </blockquote>
+            <div class="award-footer reveal" style="--i:3">
+              <div class="award-reason">
+                <h3>この一本が刺さる理由</h3>
+                <ul>
+                  <li>宮城さん・堺さん・清水さん・海老根さん・大嶋さんの5名から計8件。受け取り数は3位</li>
+                  <li>業界業種の理解を深める勉強資料づくりには、海老根さんが「ナイスギブ」、堺さんが「主体性を持った取り組み」と🌮を送った</li>
+                  <li>大嶋さんからは「案件について丁寧に教えていただき」と🌮×2。教える側としても感謝が届いた</li>
+                </ul>
+              </div>
+              <div class="award-notice">
+                <h3>このTacosが気づかせること</h3>
+                <p>頼まれる前に、周りのために手を動かす。その積み重ねが、チームの学びの土台になっていく。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 — Closing -->
+      <section class="slide" data-layout="closing" aria-roledescription="slide" aria-labelledby="s9-title">
+        <div class="closing-deco" aria-hidden="true">
+          <div class="blob blob--pink blob--a"></div>
+          <div class="blob blob--mint blob--b"></div>
+          <div class="blob blob--sun blob--c"></div>
+        </div>
+        <div class="slide__inner slide__inner--center">
+          <span class="kicker reveal" style="--i:0">Have a great week!</span>
+          <h2 class="closing__title reveal" style="--i:1" id="s9-title">
+            <span class="gradient">今週も</span><br />感謝を贈り合いましょう！
+          </h2>
+          <p class="closing__text reveal" style="--i:2">
+            先週は、52 件の「ありがとう」が、2人の誕生日のお祝いから外報・商談FBへのお礼、日々の気遣いへの感謝まで、チームの支え合いを映していました。<br />
+            今週も、小さなGiveに気づいたら気軽にTacosを送りましょう！
+          </p>
+          <a class="closing__cta reveal" style="--i:3" href="#1">先頭に戻る →</a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Chrome (bottom nav) -->
+    <div class="chrome">
+      <div class="chrome__brand">TACOS&nbsp;WEEKLY&nbsp;/&nbsp;12.14</div>
+      <nav class="controls" aria-label="Slide navigation">
+        <button class="control" data-action="prev" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <div class="counter" aria-live="polite">
+          <span id="cur">01</span><span class="counter__sep">/</span><span id="tot">09</span>
+        </div>
+        <button class="control" data-action="next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </nav>
+    </div>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="bar"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
