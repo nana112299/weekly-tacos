@@ -1,0 +1,34 @@
+{
+  "id": "slides-weekly-tacos",
+  "title": "先週のTacos",
+  "subtitle": "Weekly All Hands / 感謝のふりかえり",
+  "description": "先週(12/11-12/18)に社内で送られた 42 件の Tacos（🌮の数ベース、スレッド返信含む）を全件まとめた週次オールハンズ資料。誕生日に7名から計12件が届いた轟さん、初アポを6名から祝福された大嶋さん、PMや商談の学びを言葉にした増谷さんへの感謝など、支え合いが見えた一週間。",
+  "tags": [
+    "light",
+    "pastel",
+    "playful",
+    "tacos",
+    "all-hands"
+  ],
+  "swatches": [
+    "#fff7ed",
+    "#6b5bff",
+    "#ff7ab6",
+    "#51d0a8"
+  ],
+  "slideCount": 9,
+  "patterns": [
+    "cover",
+    "section",
+    "stats",
+    "taco-list",
+    "two-column",
+    "closing"
+  ],
+  "fonts": [
+    "Plus Jakarta Sans",
+    "Noto Sans JP",
+    "Geist Mono"
+  ],
+  "createdAt": "2026-12-18"
+}
